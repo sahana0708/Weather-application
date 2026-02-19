@@ -1,0 +1,63 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary-gradient: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.7);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  /* Centers content generally */
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--primary-gradient);
+  font-family: 'Inter', sans-serif;
+  /* overflow: hidden;  REMOVED to allow scrolling on mobile */
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  /* Changed from height to min-height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  /* Ensure padding on small screens */
+  box-sizing: border-box;
+}
+
+/* Scrollbar styling for lists */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
